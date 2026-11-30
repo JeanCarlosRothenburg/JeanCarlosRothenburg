@@ -29,15 +29,19 @@ Trabalhar em um sistema desse porte me ensinou a priorizar qualidade, padrões b
 
 ## Stack
 
+
 **Aplicada profissionalmente**
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-plain.svg colored" alt="PHP" title="PHP" width="40" height="40">
+  &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vuejs/vuejs-plain.svg" alt="Vue.js" title="Vue.js" width="40" height="40">
+  &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-plain.svg" alt="JavaScript" title="JavaScript" width="40" height="40">
+  &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-plain.svg" alt="TypeScript" title="TypeScript" width="40" height="40">
+  &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-plain.svg" alt="HTML5" title="HTML5" width="40" height="40">
+  &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-plain.svg" alt="CSS3" title="CSS3" width="40" height="40">
+  &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-plain.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40">
+  
+</p>
 
 APIs REST e SOAP · SQL · SOLID · Design Patterns · Clean Code · POO · Algoritmos e estruturas de dados
 
@@ -66,3 +70,9 @@ Opcional, quando houver repositórios para destacar:
 | --- | --- |
 | [nome-do-repo](https://github.com/JeanCarlosRothenburg/nome-do-repo) | Uma linha sobre o que é e a stack usada. |
 -->
+
+
+
+
+
+
