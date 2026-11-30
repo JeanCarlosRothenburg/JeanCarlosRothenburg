@@ -67,7 +67,11 @@ e estruturas de dados
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React/React Native" title="React/React Native" width="40" height="40"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-plain.svg" alt="Next.js" title="Next.js" width="40" height="40"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/nextjs-plain-white.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-plain.svg">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-plain.svg" alt="Next.js" title="Next.js" width="40" height="40"/>
+  </picture>
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" alt="Nest.js" title="Nest.js" width="40" height="40"/>
   &nbsp;&nbsp;
@@ -81,15 +85,27 @@ e estruturas de dados
   &nbsp;&nbsp;
   <img src="assets/pinia-plain-yellow.svg" alt="Pinia" title="Pinia" width="40" height="40"/>
   &nbsp;&nbsp;
-  <img src="assets/docker-plain-blue.svg" alt="Docker" title="Docker" width="40" height="40"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/docker/docker-plain-blue.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/docker/docker-plain-black.svg">
+    <img src="assets/docker/docker-plain-black.svg" alt="Docker" title="Docker" width="40" height="40"/>
+  </picture>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="40" height="40"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-plain-white.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="40" height="40"/>
+  </picture>
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-plain.svg" alt="Git" title="Git" width="40"height="40"/>
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/junit/junit-original.svg" alt="JUnit 5" title="JUnit 5" width="40" height="40"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg" alt="Cypress" title="Cypress" width="40" height="40"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cypress-plain-green.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg" alt="Cypress" title="Cypress" width="40" height="40"/>
+  </picture>
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sonarqube/sonarqube-original.svg" alt="SonarQube" title="SonarQube" width="40"height="40"/>
   &nbsp;&nbsp;
@@ -101,7 +117,11 @@ e estruturas de dados
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg" alt="Jest" title="Jest" width="40" height="40"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" alt="Vercel" title="Vercel" width="40" height="40"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/vercel-plain-white.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" alt="Vercel" title="Vercel" width="40" height="40"/>
+  </picture>
 </p>
 
 `TDD` `Microsserviços` `Scrum` `Kanban`
