@@ -44,17 +44,17 @@ fev/2026
 <p>
   <img src="assets/php-plain-blue.svg" alt="PHP" title="PHP" width="40" height="40">
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vuejs/vuejs-original.svg" alt="Vue.js" title="Vue.js" width="40" height="40">
+  <img src="assets/devicon/vuejs-original.svg" alt="Vue.js" title="Vue.js" width="40" height="40">
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-plain.svg" alt="JavaScript" title="JavaScript" width="40" height="40">
+  <img src="assets/devicon/javascript-plain.svg" alt="JavaScript" title="JavaScript" width="40" height="40">
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-plain.svg" alt="TypeScript" title="TypeScript" width="40" height="40">
+  <img src="assets/devicon/typescript-plain.svg" alt="TypeScript" title="TypeScript" width="40" height="40">
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-plain.svg" alt="HTML5" title="HTML5" width="40" height="40">
+  <img src="assets/devicon/html5-plain.svg" alt="HTML5" title="HTML5" width="40" height="40">
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-plain.svg" alt="CSS3" title="CSS3" width="40" height="40">
+  <img src="assets/devicon/css3-plain.svg" alt="CSS3" title="CSS3" width="40" height="40">
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-plain.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40">
+  <img src="assets/devicon/postgresql-plain.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40">
 </p>
 
 APIs REST e SOAP · SQL · SOLID · Design Patterns · Clean Code · POO · Algoritmos
@@ -63,9 +63,9 @@ e estruturas de dados
 **Conhecimento (ainda não aplicado profissionalmente)**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel" title="Laravel" width="40" height="40"/>
+  <img src="assets/devicon/laravel-original.svg" alt="Laravel" title="Laravel" width="40" height="40"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React/React Native" title="React/React Native" width="40" height="40"/>
+  <img src="assets/devicon/react-original.svg" alt="React/React Native" title="React/React Native" width="40" height="40"/>
   &nbsp;&nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/nextjs-plain-white.svg">
@@ -73,15 +73,15 @@ e estruturas de dados
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-plain.svg" alt="Next.js" title="Next.js" width="40" height="40"/>
   </picture>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" alt="Nest.js" title="Nest.js" width="40" height="40"/>
+  <img src="assets/devicon/nestjs-original.svg" alt="Nest.js" title="Nest.js" width="40" height="40"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-plain.svg" alt="Node.js" title="Node.js" width="40" height="40"/>
+  <img src="assets/devicon/nodejs-plain.svg" alt="Node.js" title="Node.js" width="40" height="40"/>
   &nbsp;&nbsp;
   <img src="assets/python-plain-blue-yellow.svg" alt="Python" title="Python" width="40" height="40"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40"/>
+  <img src="assets/devicon/java-original.svg" alt="Java" title="Java" width="40" height="40"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuetify/vuetify-plain.svg" alt="Vuetify" title="Vuetify" width="40" height="40"/>
+  <img src="assets/devicon/vuetify-plain.svg" alt="Vuetify" title="Vuetify" width="40" height="40"/>
   &nbsp;&nbsp;
   <img src="assets/pinia-plain-yellow.svg" alt="Pinia" title="Pinia" width="40" height="40"/>
   &nbsp;&nbsp;
@@ -97,9 +97,9 @@ e estruturas de dados
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="40" height="40"/>
   </picture>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-plain.svg" alt="Git" title="Git" width="40"height="40"/>
+  <img src="assets/devicon/git-plain.svg" alt="Git" title="Git" width="40"height="40"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/junit/junit-original.svg" alt="JUnit 5" title="JUnit 5" width="40" height="40"/>
+  <img src="assets/devicon/junit-original.svg" alt="JUnit 5" title="JUnit 5" width="40" height="40"/>
   &nbsp;&nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cypress-plain-green.svg">
@@ -107,15 +107,15 @@ e estruturas de dados
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg" alt="Cypress" title="Cypress" width="40" height="40"/>
   </picture>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sonarqube/sonarqube-original.svg" alt="SonarQube" title="SonarQube" width="40"height="40"/>
+  <img src="assets/devicon/sonarqube-original.svg" alt="SonarQube" title="SonarQube" width="40"height="40"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rabbitmq/rabbitmq-original.svg" alt="RabbitMQ" title="RabbitMQ" width="40" height="40" />
+  <img src="assets/devicon/rabbitmq-original.svg" alt="RabbitMQ" title="RabbitMQ" width="40" height="40" />
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" alt="Firebase" title="Firebase" width="40" height="40" />
+  <img src="assets/devicon/firebase-original.svg" alt="Firebase" title="Firebase" width="40" height="40" />
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unifiedmodelinglanguage/unifiedmodelinglanguage-original.svg" alt="UML" title="UML" width="40" height="40" />
+  <img src="assets/devicon/unifiedmodelinglanguage-original.svg" alt="UML" title="UML" width="40" height="40" />
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg" alt="Jest" title="Jest" width="40" height="40"/>
+  <img src="assets/devicon/jest-plain.svg" alt="Jest" title="Jest" width="40" height="40"/>
   &nbsp;&nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/vercel-plain-white.svg">
