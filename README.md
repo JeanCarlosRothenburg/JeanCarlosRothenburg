@@ -42,7 +42,7 @@ fev/2026
 **Aplicada profissionalmente**
 
 <p>
-  <img src="assets/php-plain-blue.svg" alt="PHP" title="PHP" width="40" height="40">
+  <img src="assets/devicon/php-plain-blue.svg" alt="PHP" title="PHP" width="40" height="40">
   &nbsp;&nbsp;
   <img src="assets/devicon/vuejs-original.svg" alt="Vue.js" title="Vue.js" width="40" height="40">
   &nbsp;&nbsp;
@@ -53,6 +53,8 @@ fev/2026
   <img src="assets/devicon/html5-plain.svg" alt="HTML5" title="HTML5" width="40" height="40">
   &nbsp;&nbsp;
   <img src="assets/devicon/css3-plain.svg" alt="CSS3" title="CSS3" width="40" height="40">
+  &nbsp;&nbsp;
+  <img src="assets/devicon/sass-original.svg" alt="Sass" title="Sass" width="40" height="40">
   &nbsp;&nbsp;
   <img src="assets/devicon/postgresql-plain.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40">
 </p>
@@ -68,59 +70,63 @@ e estruturas de dados
   <img src="assets/devicon/react-original.svg" alt="React/React Native" title="React/React Native" width="40" height="40"/>
   &nbsp;&nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/nextjs-plain-white.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-plain.svg">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-plain.svg" alt="Next.js" title="Next.js" width="40" height="40"/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/devicon/nextjs/nextjs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/devicon/nextjs/nextjs-light.svg">
+    <img src="assets/devicon/nextjs/nextjs-light.svg" alt="Next.js" title="Next.js" width="40" height="40"/>
   </picture>
   &nbsp;&nbsp;
   <img src="assets/devicon/nestjs-original.svg" alt="Nest.js" title="Nest.js" width="40" height="40"/>
   &nbsp;&nbsp;
   <img src="assets/devicon/nodejs-plain.svg" alt="Node.js" title="Node.js" width="40" height="40"/>
   &nbsp;&nbsp;
-  <img src="assets/python-plain-blue-yellow.svg" alt="Python" title="Python" width="40" height="40"/>
+  <img src="assets/devicon/python-plain-blue-yellow.svg" alt="Python" title="Python" width="40" height="40"/>
   &nbsp;&nbsp;
   <img src="assets/devicon/java-original.svg" alt="Java" title="Java" width="40" height="40"/>
   &nbsp;&nbsp;
   <img src="assets/devicon/vuetify-plain.svg" alt="Vuetify" title="Vuetify" width="40" height="40"/>
   &nbsp;&nbsp;
+  <img src="assets/devicon/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="40" height="40"/>
+  &nbsp;&nbsp;
   <img src="assets/pinia-plain-yellow.svg" alt="Pinia" title="Pinia" width="40" height="40"/>
   &nbsp;&nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/docker/docker-plain-blue.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/docker/docker-plain-black.svg">
-    <img src="assets/docker/docker-plain-black.svg" alt="Docker" title="Docker" width="40" height="40"/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/docker/docker-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/docker/docker-light.svg">
+    <img src="assets/docker/docker-light.svg" alt="Docker" title="Docker" width="40" height="40"/>
   </picture>
   &nbsp;&nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/github-plain-white.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="40" height="40"/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/devicon/github/github-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/devicon/github/github-light.svg">
+    <img src="assets/devicon/github/github-light.svg" alt="GitHub" title="GitHub" width="40" height="40"/>
   </picture>
   &nbsp;&nbsp;
-  <img src="assets/devicon/git-plain.svg" alt="Git" title="Git" width="40"height="40"/>
+  <img src="assets/devicon/git-plain.svg" alt="Git" title="Git" width="40" height="40"/>
   &nbsp;&nbsp;
   <img src="assets/devicon/junit-original.svg" alt="JUnit 5" title="JUnit 5" width="40" height="40"/>
   &nbsp;&nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cypress-plain-green.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg" alt="Cypress" title="Cypress" width="40" height="40"/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/devicon/cypressio/cypressio-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/devicon/cypressio/cypressio-light.svg">
+    <img src="assets/devicon/cypressio/cypressio-light.svg" alt="Cypress" title="Cypress" width="40" height="40"/>
   </picture>
   &nbsp;&nbsp;
-  <img src="assets/devicon/sonarqube-original.svg" alt="SonarQube" title="SonarQube" width="40"height="40"/>
+  <img src="assets/devicon/sonarqube-original.svg" alt="SonarQube" title="SonarQube" width="40" height="40"/>
   &nbsp;&nbsp;
   <img src="assets/devicon/rabbitmq-original.svg" alt="RabbitMQ" title="RabbitMQ" width="40" height="40" />
   &nbsp;&nbsp;
   <img src="assets/devicon/firebase-original.svg" alt="Firebase" title="Firebase" width="40" height="40" />
+  &nbsp;&nbsp;
+  <img src="assets/devicon/supabase-original.svg" alt="Supabase" title="Supabase" width="40" height="40" />
   &nbsp;&nbsp;
   <img src="assets/devicon/unifiedmodelinglanguage-original.svg" alt="UML" title="UML" width="40" height="40" />
   &nbsp;&nbsp;
   <img src="assets/devicon/jest-plain.svg" alt="Jest" title="Jest" width="40" height="40"/>
   &nbsp;&nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/vercel-plain-white.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" alt="Vercel" title="Vercel" width="40" height="40"/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/devicon/vercel/vercel-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/devicon/vercel/vercel-light.svg">
+    <img src="assets/devicon/vercel/vercel-light.svg" alt="Vercel" title="Vercel" width="40" height="40"/>
   </picture>
 </p>
 
