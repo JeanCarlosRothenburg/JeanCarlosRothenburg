@@ -106,9 +106,9 @@ e estruturas de dados
   <img src="assets/devicon/junit-original.svg" alt="JUnit 5" title="JUnit 5" width="40" height="40"/>
   &nbsp;&nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/devicon/cypressio/cypressio-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/devicon/cypressio/cypressio-light.svg">
-    <img src="assets/devicon/cypressio/cypressio-light.svg" alt="Cypress" title="Cypress" width="40" height="40"/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/devicon/cypress/cypressio-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/devicon/cypress/cypressio-light.svg">
+    <img src="assets/devicon/cypress/cypressio-light.svg" alt="Cypress" title="Cypress" width="40" height="40"/>
   </picture>
   &nbsp;&nbsp;
   <img src="assets/devicon/sonarqube-original.svg" alt="SonarQube" title="SonarQube" width="40" height="40"/>
