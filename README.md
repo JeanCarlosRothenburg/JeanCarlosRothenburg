@@ -6,29 +6,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jean-carlos-rothenburg-968a4a20a/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg">
-      <img src="assets/buttons/linkedin-light.svg" alt="LinkedIn" height="40">
-    </picture>
-  </a>
+  <a href="https://www.linkedin.com/in/jean-carlos-rothenburg-968a4a20a/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg"><img src="assets/buttons/linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
   &nbsp;
-  <a href="mailto:jeancarlosrothenburg13@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/email-light.svg">
-      <img src="assets/buttons/email-light.svg" alt="E-mail" height="40">
-    </picture>
-  </a>
+  <a href="mailto:jeancarlosrothenburg13@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/email-light.svg"><img src="assets/buttons/email-light.svg" alt="E-mail" height="40"></picture></a>
   &nbsp;
-  <a href="Curriculo-Jean-Carlos-Rothenburg.pdf">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/curriculo-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/curriculo-light.svg">
-      <img src="assets/buttons/curriculo-light.svg" alt="Currículo" height="40">
-    </picture>
-  </a>
+  <a href="Curriculo-Jean-Carlos-Rothenburg.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/curriculo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/curriculo-light.svg"><img src="assets/buttons/curriculo-light.svg" alt="Currículo" height="40"></picture></a>
 </p>
 
 ---
