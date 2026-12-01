@@ -28,8 +28,11 @@ gente.
 
 ## Experiência
 
-**Desenvolvedor Full Stack · IPM Sistemas** · mais de 3 anos, encerrado em
-fev/2026
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline/timeline-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/timeline/timeline-light.svg">
+  <img src="assets/timeline/timeline-light.svg" alt="IPM Sistemas, fev/2022 a mar/2026: Desenvolvedor Full Stack (set/2023 a mar/2026) e Técnico em Infraestrutura (fev/2022 a set/2023)">
+</picture>
 
 - Desenvolvimento de ponta a ponta em PHP, Vue.js, JavaScript, TypeScript, HTML
   e CSS.
