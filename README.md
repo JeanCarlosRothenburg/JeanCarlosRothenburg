@@ -6,8 +6,29 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jean-carlos-rothenburg-968a4a20a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/JeanCarlosRothenburg"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/jean-carlos-rothenburg-968a4a20a/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg">
+      <img src="assets/buttons/linkedin-light.svg" alt="LinkedIn" height="40">
+    </picture>
+  </a>
+  &nbsp;
+  <a href="mailto:jeancarlosrothenburg13@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/email-light.svg">
+      <img src="assets/buttons/email-light.svg" alt="E-mail" height="40">
+    </picture>
+  </a>
+  &nbsp;
+  <a href="Curriculo-Jean-Carlos-Rothenburg.pdf">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/curriculo-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/curriculo-light.svg">
+      <img src="assets/buttons/curriculo-light.svg" alt="Currículo" height="40">
+    </picture>
+  </a>
 </p>
 
 ---
@@ -16,8 +37,8 @@
 
 Estudante de Engenharia de Software na Universidade do Estado de Santa Catarina
 (UDESC) e formado em técnico em Informática integrado ao ensino médio pelo
-Instituo Federal Catarinense (IFC). Por mais de três anos, atuei
-profissionalmente como desenvolvedor Full Stack, realizando a manutenção e
+Instituto Federal Catarinense (IFC). De março de 2023 a fevereiro de 2026,
+atuei profissionalmente como desenvolvedor Full Stack, realizando a manutenção e
 implementação de novas _features_ em um sistema legado em PHP usado por **mais
 de 850 prefeituras, câmaras municipais e autarquias**, com **2 milhões de
 usuários** e **mais de 150 milhões de atendimentos digitais por ano**.
@@ -28,17 +49,43 @@ gente.
 
 ## Experiência
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline/timeline-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/timeline/timeline-light.svg">
-  <img src="assets/timeline/timeline-light.svg" alt="IPM Sistemas, 4 anos e 2 meses: Desenvolvedor Full Stack (set/2023 a mar/2026) e Técnico em Infraestrutura (fev/2022 a set/2023)">
-</picture>
+<table>
+  <tr>
+    <td width="120" align="center" valign="middle">
+      <img src="assets/ipm/ipm-logo.svg" alt="Logo da IPM Sistemas" width="72" height="72">
+      <br>
+      <sub><b>IPM Sistemas</b></sub>
+    </td>
+    <td valign="top">
+      <b>Desenvolvedor Full Stack</b> · 03/2023 – 02/2026
+      <ul>
+        <li>
+          Manutenção e implementação de novas <i>features</i> em um sistema
+          legado em PHP usado por <b>mais de 850 prefeituras, câmaras
+          municipais e autarquias</b>, com <b>2 milhões de usuários</b> e
+          <b>mais de 150 milhões de atendimentos digitais por ano</b>.
+        </li>
+        <li>
+          Principal desenvolvedor responsável por evoluir e manter o módulo de
+          gestão global de documentos, utilizado por todos os demais módulos do
+          sistema.
+        </li>
+        <li>
+          Desenvolvimento de ponta a ponta em PHP, Vue.js, JavaScript,
+          TypeScript, HTML e CSS.
+        </li>
+        <li>Modelagem e consultas em PostgreSQL.</li>
+        <li>Integração de sistemas por APIs REST e SOAP.</li>
+        <li>
+          Aplicação de princípios SOLID, design patterns, Clean Code e POO.
+        </li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-- Desenvolvimento de ponta a ponta em PHP, Vue.js, JavaScript, TypeScript, HTML
-  e CSS.
-- Modelagem e consultas em PostgreSQL.
-- Integração de sistemas por APIs REST e SOAP.
-- Aplicação de princípios SOLID, design patterns, Clean Code e POO.
+Histórico completo no
+[LinkedIn](https://www.linkedin.com/in/jean-carlos-rothenburg-968a4a20a/).
 
 ## Stack
 
