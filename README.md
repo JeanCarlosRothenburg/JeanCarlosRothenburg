@@ -117,18 +117,21 @@ testabilidade com TDD e testes automatizados, segurança e observabilidade.
     <img src="assets/devicon/vercel/vercel-light.svg" alt="Vercel" title="Vercel" width="40" height="40"/>
   </picture>
 </p>
+
+## Estatísticas do GitHub
+
 <p>
   <a href="https://github.com/JeanCarlosRothenburg">
     <picture>
       <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://github-readme-stats-iota-sooty-69.vercel.app/api?username=JeanCarlosRothenburg&locale=pt-br&show_icons=true&custom_title=Minhas%20Estat%C3%ADsticas&show=reviews%2Cprs_merged_percentage&hide=stars&commits_year=2026&theme=dark"
+        srcset="https://github-readme-stats-iota-sooty-69.vercel.app/api?username=JeanCarlosRothenburg&locale=pt-br&show_icons=true&hide_title=true&show=reviews%2Cprs_merged_percentage&hide=stars&theme=dark"
       >
       <source
         media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-        srcset="https://github-readme-stats-iota-sooty-69.vercel.app/api?username=JeanCarlosRothenburg&locale=pt-br&show_icons=true&custom_title=Minhas%20Estat%C3%ADsticas&show=reviews%2Cprs_merged_percentage&hide=stars&commits_year=2026"
+        srcset="https://github-readme-stats-iota-sooty-69.vercel.app/api?username=JeanCarlosRothenburg&locale=pt-br&show_icons=true&hide_title=true&show=reviews%2Cprs_merged_percentage&hide=stars"
       >
-      <img src="https://github-readme-stats-iota-sooty-69.vercel.app/api?username=JeanCarlosRothenburg&locale=pt-br&show_icons=true&custom_title=Minhas%20Estat%C3%ADsticas&show=reviews%2Cprs_merged_percentage&hide=stars&commits_year=2026" alt="GitHub stats de Jean Carlos Rothenburg">
+      <img src="https://github-readme-stats-iota-sooty-69.vercel.app/api?username=JeanCarlosRothenburg&locale=pt-br&show_icons=true&hide_title=true&show=reviews%2Cprs_merged_percentage&hide=stars" alt="GitHub stats de Jean Carlos Rothenburg">
     </picture>
   </a>
 </p>
