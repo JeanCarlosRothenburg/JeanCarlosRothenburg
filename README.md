@@ -5,31 +5,15 @@
   Presidente Getúlio, Santa Catarina
 </p>
 
+<!-- prettier-ignore-start -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/jean-carlos-rothenburg-968a4a20a/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg">
-      <img src="assets/buttons/linkedin-light.svg" alt="LinkedIn" height="40">
-    </picture>
-  </a>
+  <a href="https://www.linkedin.com/in/jean-carlos-rothenburg-968a4a20a/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg"><img src="assets/buttons/linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
   &nbsp;
-  <a href="mailto:jeancarlosrothenburg13@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/email-light.svg">
-      <img src="assets/buttons/email-light.svg" alt="E-mail" height="40">
-    </picture>
-  </a>
+  <a href="mailto:jeancarlosrothenburg13@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/email-light.svg"><img src="assets/buttons/email-light.svg" alt="E-mail" height="40"></picture></a>
   &nbsp;
-  <a href="Curriculo-Jean-Carlos-Rothenburg.pdf">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/curriculo-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/curriculo-light.svg">
-      <img src="assets/buttons/curriculo-light.svg" alt="Currículo" height="40">
-    </picture>
-  </a>
+  <a href="Curriculo-Jean-Carlos-Rothenburg.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/curriculo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/curriculo-light.svg"><img src="assets/buttons/curriculo-light.svg" alt="Currículo" height="40"></picture></a>
 </p>
+<!-- prettier-ignore-end -->
 
 ---
 
@@ -132,4 +116,19 @@ testabilidade com TDD e testes automatizados, segurança e observabilidade.
     <source media="(prefers-color-scheme: light)" srcset="assets/devicon/vercel/vercel-light.svg">
     <img src="assets/devicon/vercel/vercel-light.svg" alt="Vercel" title="Vercel" width="40" height="40"/>
   </picture>
+</p>
+<p>
+  <a href="https://github.com/JeanCarlosRothenburg">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://github-readme-stats-iota-sooty-69.vercel.app/api?username=JeanCarlosRothenburg&locale=pt-br&show_icons=true&custom_title=Minhas%20Estat%C3%ADsticas&show=reviews%2Cprs_merged_percentage&hide=stars&commits_year=2026&theme=dark"
+      >
+      <source
+        media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
+        srcset="https://github-readme-stats-iota-sooty-69.vercel.app/api?username=JeanCarlosRothenburg&locale=pt-br&show_icons=true&custom_title=Minhas%20Estat%C3%ADsticas&show=reviews%2Cprs_merged_percentage&hide=stars&commits_year=2026"
+      >
+      <img src="https://github-readme-stats-iota-sooty-69.vercel.app/api?username=JeanCarlosRothenburg&locale=pt-br&show_icons=true&custom_title=Minhas%20Estat%C3%ADsticas&show=reviews%2Cprs_merged_percentage&hide=stars&commits_year=2026" alt="GitHub stats de Jean Carlos Rothenburg">
+    </picture>
+  </a>
 </p>
